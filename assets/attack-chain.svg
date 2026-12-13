@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Attack chain</title>
+  <desc id="desc">From a payment-themed email to plugin injection and a payment document.</desc>
+  <rect width="1200" height="430" fill="#ffffff"/>
+  <text x="40" y="52" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Attack chain</text>
+  <text x="40" y="80" fill="#6b7280" font-family="Arial, Helvetica, sans-serif" font-size="14">From invoice lure to payment fraud attempt</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g>
+      <rect x="20" y="150" width="150" height="100" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+      <text x="36" y="184" fill="#111827" font-size="13" font-weight="700">Invoice lure</text>
+      <text x="36" y="206" fill="#6b7280" font-size="11">payment-themed</text>
+      <text x="36" y="223" fill="#6b7280" font-size="11">email</text>
+    </g>
+    <g>
+      <rect x="190" y="150" width="150" height="100" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+      <text x="206" y="184" fill="#111827" font-size="13" font-weight="700">Archive</text>
+      <text x="206" y="206" fill="#6b7280" font-size="11">executable</text>
+      <text x="206" y="223" fill="#6b7280" font-size="11">disguised as document</text>
+    </g>
+    <g>
+      <rect x="360" y="150" width="150" height="100" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+      <text x="376" y="184" fill="#111827" font-size="13" font-weight="700">Dropper</text>
+      <text x="376" y="206" fill="#6b7280" font-size="11">temporary copies</text>
+      <text x="376" y="223" fill="#6b7280" font-size="11">child process</text>
+    </g>
+    <g>
+      <rect x="530" y="150" width="150" height="100" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+      <text x="546" y="184" fill="#111827" font-size="13" font-weight="700">COM persistence</text>
+      <text x="546" y="206" fill="#6b7280" font-size="11">user-scope</text>
+      <text x="546" y="223" fill="#6b7280" font-size="11">registration</text>
+    </g>
+    <g>
+      <rect x="700" y="150" width="150" height="100" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+      <text x="716" y="184" fill="#111827" font-size="13" font-weight="700">Registry core</text>
+      <text x="716" y="206" fill="#6b7280" font-size="11">encrypted</text>
+      <text x="716" y="223" fill="#6b7280" font-size="11">no disk image</text>
+    </g>
+    <g>
+      <rect x="870" y="150" width="150" height="100" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+      <text x="886" y="184" fill="#111827" font-size="13" font-weight="700">Memory-only RAT</text>
+      <text x="886" y="206" fill="#6b7280" font-size="11">reflective loading</text>
+      <text x="886" y="223" fill="#6b7280" font-size="11">inside explorer.exe</text>
+    </g>
+    <g>
+      <rect x="1040" y="150" width="150" height="100" rx="6" fill="#fff5f5" stroke="#dc2626"/>
+      <text x="1056" y="184" fill="#111827" font-size="13" font-weight="700">Plugin injection</text>
+      <text x="1056" y="206" fill="#6b7280" font-size="11">banking workflow</text>
+      <text x="1056" y="223" fill="#6b7280" font-size="11">payment document</text>
+    </g>
+  </g>
+
+  <g stroke="#dc2626" stroke-width="2" fill="none">
+    <line x1="170" y1="200" x2="185" y2="200"/>
+    <line x1="340" y1="200" x2="355" y2="200"/>
+    <line x1="510" y1="200" x2="525" y2="200"/>
+    <line x1="680" y1="200" x2="695" y2="200"/>
+    <line x1="850" y1="200" x2="865" y2="200"/>
+    <line x1="1020" y1="200" x2="1035" y2="200"/>
+  </g>
+
+  <g fill="#dc2626" font-family="Arial, Helvetica, sans-serif" font-size="11">
+    <text x="174" y="190">1</text>
+    <text x="344" y="190">2</text>
+    <text x="514" y="190">3</text>
+    <text x="684" y="190">4</text>
+    <text x="854" y="190">5</text>
+    <text x="1024" y="190">6</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">
+    <text x="40" y="310">1 — delivery</text>
+    <text x="210" y="310">2 — execution</text>
+    <text x="380" y="310">3 — staging</text>
+    <text x="550" y="310">4 — persistence</text>
+    <text x="720" y="310">5 — memory residency</text>
+    <text x="890" y="310">6 — banking workflow</text>
+  </g>
+  <line x1="40" y1="335" x2="1160" y2="335" stroke="#e5e7eb"/>
+</svg>
